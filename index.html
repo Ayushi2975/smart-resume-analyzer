@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🚀 Smart Resume Analyzer</h1>
+
+  <button class="toggle" onclick="toggleDark()">🌙 Toggle Dark Mode</button>
+
+  <div class="card">
+
+    <!-- PDF Upload -->
+    <input type="file" id="fileInput" accept=".pdf">
+    
+    <textarea id="resume" placeholder="📄 Paste your resume..."></textarea>
+    <textarea id="job" placeholder="💼 Paste job description..."></textarea>
+
+    <button onclick="analyze()">Analyze Resume</button>
+
+    <!-- Loading Spinner -->
+    <div id="loading" class="hidden">⏳ Analyzing...</div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container hidden">
+      <div id="progress-bar"></div>
+    </div>
+
+    <div id="result"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
